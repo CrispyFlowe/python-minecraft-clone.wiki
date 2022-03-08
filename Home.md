@@ -16,7 +16,9 @@ Then, you can try to change like this:
                 def on_resize(self, width, height):
 	
 		printf("Resize %d * %d", width, height)
-		gl.glViewport(0, 0, width * 2, height * 2)
+
+                # before: gl.glViewport(0, 0, width, height)
+		gl.glViewport(0, 0, width * 2, height * 2) # multiply width & height by 2
 
 		self.camera.width = width
 		self.camera.height = height
