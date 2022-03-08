@@ -13,9 +13,9 @@ Then, you can try to change like this:
 ![def on_resize(self, width, height)](https://user-images.githubusercontent.com/99111597/157190654-bd41230d-8681-4f72-9514-775fecad43ec.jpeg)
 
 
-                def on_resize(self, width, height):
+def on_resize(self, width, height):
 	
-		printf("Resize %d * %d", width, height)
+		print(f"Resize {width} * {height}")
 
                 # before: gl.glViewport(0, 0, width, height)
 		gl.glViewport(0, 0, width * 2, height * 2) # multiply width & height by 2
