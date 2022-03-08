@@ -1,5 +1,8 @@
 Welcome to the python-minecraft-clone wiki!
 
+
+This wiki page Write by CrispyFlowe
+
 If you have problem when you using Mac:
 if the size was only 1/4, like this
 
@@ -21,5 +24,17 @@ Then, you can try to change like this:
 It will be normal:
 
 ![DISPLAY](https://user-images.githubusercontent.com/99111597/157190808-4a1dea18-e538-4bdf-9d4f-480e283f343b.jpeg)
+
+
+
+ - CrispyFlowe
+
+
+If you still have problem, you can contact me at
+
+ * Youtube - 1: https://www.youtube.com/channel/UCzD7B_hlD90RUaCyHZzBmWg
+ * Youtube - 2: https://m.youtube.com/channel/UCMJBARUQArhtbNp7v13n1RQ
+ * Github: https://github.com/CrispyFlowe
+ * Gmail: (1) cflowe1357@gmail.com | (2) cflowetourist@gmail.com
 
 
